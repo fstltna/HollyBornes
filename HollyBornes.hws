@@ -15,10 +15,10 @@
 ; General Public License for more details: https://www.gnu.org/licenses/
 ; ============================================================================
 
-@REQUIRE "rapagui.hwp"
+@REQUIRE "RapaGUI", {Link = True}
 
 @APPTITLE "HollyBornes"
-@APPVERSION "$VER: HollyBornes 2.2 (30.10.2026)"
+@APPVERSION "$VER: HollyBornes 2.3 (06.11.2026)"
 @APPAUTHOR "Marisa Giancarla"
 @APPCOPYRIGHT "(C) 2026 Marisa Giancarla - GNU GPL"
 @APPDESCRIPTION "The classic French road-race card game"
@@ -1572,7 +1572,7 @@ moai.CreateApp([[
          <hgroup>
             <image brush="1"/>
             <vgroup>
-               <text>HollyBornes 2.2</text>
+               <text>HollyBornes 2.3</text>
                <text> </text>
                <text>A Hollywood take on the classic French road-race</text>
                <text>card game Mille Bornes, written in Hollywood</text>
