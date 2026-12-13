@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=HollyBornes
+GenericName=Card Game
+Comment=Mille Bornes card game with computer and online play
+Exec=hollybornes
+Icon=${SNAP}/meta/gui/hollybornes.png
+Terminal=false
+Categories=Game;CardGame;
+Keywords=cards;mille bornes;racing;

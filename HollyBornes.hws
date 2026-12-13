@@ -15,7 +15,7 @@
 ; General Public License for more details: https://www.gnu.org/licenses/
 ; ============================================================================
 
-@REQUIRE "RapaGUI", {Link = True}
+@REQUIRE "rapagui", {Link = True}
 
 @APPTITLE "HollyBornes"
 @APPVERSION "$VER: HollyBornes 2.3 (06.11.2026)"
